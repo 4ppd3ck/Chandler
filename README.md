@@ -1,4 +1,24 @@
+<div align="center">
+
+<img src="icons/png/256x256.png" width="128" alt="chandler" />
+
 # chandler
+
+**One self-contained binary to outfit a developer or ops machine.**<br>
+Detects your platform, checks prerequisites, and installs your everyday toolkit.
+
+[![Release](https://img.shields.io/github/v/release/4ppd3ck/Chandler?label=release&color=6f42c1)](https://github.com/4ppd3ck/Chandler/releases)
+[![Stars](https://img.shields.io/github/stars/4ppd3ck/Chandler?style=flat&color=eab308)](https://github.com/4ppd3ck/Chandler/stargazers)
+[![Downloads](https://img.shields.io/github/downloads/4ppd3ck/Chandler/total?label=downloads&color=0ea5e9)](https://github.com/4ppd3ck/Chandler/releases)
+[![License](https://img.shields.io/badge/license-MIT-22c55e)](LICENSE)
+[![OS](https://img.shields.io/badge/OS-Windows%20%C2%B7%20macOS%20%C2%B7%20Linux%20%C2%B7%20FreeBSD-555555)](#platform-support)
+[![Arch](https://img.shields.io/badge/arch-amd64%20%C2%B7%20arm64%20%C2%B7%20arm%20%C2%B7%20riscv64-555555)](#platform-support)
+
+[⬇️ **Download**](https://github.com/4ppd3ck/Chandler/releases) · [🌐 **Website**](https://4ppd3ck.github.io/Chandler/) · [🚀 **Quick start**](#quick-start) · [📦 **What it installs**](#what-it-installs) · [🖥️ **Platform support**](#platform-support) · [📜 **Changelog**](CHANGELOG.md)
+
+</div>
+
+---
 
 A ship chandler outfits a vessel and its crew for the next leg — provisions,
 spare parts, the equipment that keeps the ship working while it sits at the
